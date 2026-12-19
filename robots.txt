@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://kareemsakroo67-ship-it.github.io/kareem-sakr
+Sitemap: https://kareemsakroo67-ship-it.github.io/kareem-sakr/sitemap.xml
